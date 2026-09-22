@@ -20,6 +20,6 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "hugo-bin": "^0.89.0"
+    "hugo-bin": "^0.163.0"
   }
 }
